@@ -93,7 +93,7 @@ Several sections are conditional. They are tagged in the source with a `componen
 | Flag | Controls |
 | --- | --- |
 | `undergraduate` | Math 4353 course number and point totals. Listed only in `publication-4353.ptx`. |
-| `graduate` | Math 5353 course number and point totals, the extra exam and homework problems, and the excursion report and presentation. Listed only in `publication-5353.ptx`. |
+| `graduate` | Math 5353 course number and point totals, the extra exam and homework problems, and the excursion presentation. Listed only in `publication-5353.ptx`. |
 | `exams` | Exams section and make-up policy. |
 | `engagement` | Graded participation/engagement. |
 | `homework` | Homework section. |

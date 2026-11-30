@@ -10,7 +10,7 @@
   <xi:include href="engagement.ptx"/>
   <xi:include href="homework.ptx"/>
   <xi:include href="quizzes.ptx"/>
-  <xi:include href="report.ptx"/>
+  <xi:include href="presentation.ptx"/>
   <xi:include href="weights.ptx"/>
   <xi:include href="grading_scale.ptx"/>
 </section>
