@@ -10,11 +10,6 @@
     The exams are scheduled as follows:
   </p>
 
-  <p component="graduate">
-    Each exam will include additional problems required only of graduate students.
-    These problems ask for longer or less routine proofs than the problems common to both courses.
-  </p>
-
   <assemblage>
     <tabular halign="center">
       <row header="yes" bottom="minor" >
@@ -31,6 +26,11 @@
       </row>
     </tabular>
   </assemblage>
+
+  <p component="graduate">
+    Each exam will include additional problems required only of graduate students.
+    These problems ask for longer or less routine proofs than the problems common to both courses.
+  </p>
 
   <warning>
     <p>

@@ -28,7 +28,7 @@ source/
   frontmatter.ptx        Author, copyright, license
   contact_information/   Instructor info, office hours, email etiquette
   course_information/    Description, topics, prerequisites, SLOs, methods
-  evaluation/            Weights, grading scale, exams, homework, quizzes, engagement
+  evaluation/            Weights, grading scale, exams, homework, preparation and presentations
   course_policies/       Textbook, attendance, late work, make-ups, honor code
   student_services/      Disability, counseling, ENS, withdrawal, LMS help, tutoring
 ```
@@ -58,7 +58,7 @@ The remaining placeholder prose should be filled in directly in the correspondin
 | [`evaluation/weights.ptx`](source/evaluation/weights.ptx) | Grade categories and weights (defaults: homework 25%, quizzes and engagement 15%, midterm 25%, final 35%) |
 | [`evaluation/grading_scale.ptx`](source/evaluation/grading_scale.ptx) | Letter-grade cutoffs (defaults to a straight 90/80/70/60 scale) |
 
-The evaluation and policy sections (`exams.ptx`, `homework.ptx`, `quizzes.ptx`, `engagement.ptx`, `late.ptx`, `attendance.ptx`, `make-up.ptx`) ship with working default prose. Read them before publishing — they state specific policies, such as late work not being accepted and academic dishonesty resulting in a grade of F for the course.
+The evaluation and policy sections (`exams.ptx`, `homework.ptx`, `preparation.ptx`, `presentation.ptx`, `late.ptx`, `attendance.ptx`, `make-up.ptx`) ship with working default prose. Read them before publishing — they state specific policies, such as late work not being accepted and academic dishonesty resulting in a grade of F for the course.
 
 ### Branding and personal defaults
 
@@ -93,11 +93,10 @@ Several sections are conditional. They are tagged in the source with a `componen
 | Flag | Controls |
 | --- | --- |
 | `undergraduate` | Math 4353 course number and point totals. Listed only in `publication-4353.ptx`. |
-| `graduate` | Math 5353 course number and point totals, the extra exam and homework problems, and the presentation. Listed only in `publication-5353.ptx`. |
+| `graduate` | Math 5353 course number and point totals, the extra exam and homework problems, and the graduate presentation. Listed only in `publication-5353.ptx`. |
 | `exams` | Exams section and make-up policy. |
-| `engagement` | Graded participation/engagement. |
+| `engagement` | Graded preparation and presentations, and its make-up policy. |
 | `homework` | Homework section. |
-| `quizzes` | Quizzes section. |
 | `BARC` | BARC university tutoring resources. |
 | `mathclub` | Math Club tutoring resources. |
 

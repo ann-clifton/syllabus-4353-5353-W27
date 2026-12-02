@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<subsection xml:id="preparation" component="engagement">
+  <title>Preparation and Presentations</title>
+  <p>
+    Part of most class meetings is given to student presentations of proofs.
+    The presentation problems for each meeting are taken from the current homework set and are listed with it.
+    Before each class meeting, you should read the assigned sections and attempt that meeting's presentation problems.
+  </p>
+
+  <p>
+    At the beginning of class, you will sign in on a sheet that lists the day's presentation problems and mark each problem that you are prepared to present.
+    I will call on presenters from the sign-in sheet, giving priority to students who have presented least often.
+    A presentation lasts about seven minutes.
+    Begin with the statement of the problem and the framework of the proof, that is, what is assumed and what must be shown, and then give the main idea of the argument.
+  </p>
+
+  <p>
+    A presentation does not need to be correct or complete to receive credit.
+    A careful account of where an attempt became stuck is a valuable contribution to the class.
+    While a classmate presents, you are expected to ask questions and to identify steps that require justification.
+  </p>
+
+  <p component="graduate">
+    Graduate students may be called on to present any assigned problem, including the advanced exercises assigned only to graduate students.
+  </p>
+
+  <p>
+    Your score in this category has two equal parts.
+    <dl>
+      <li>
+        <title>Preparation</title>
+        <p>
+          For each class meeting that has presentation problems, you receive full preparation credit if you mark at least one problem on the sign-in sheet and make a prepared attempt at any problem you are called on to present.
+          Your two lowest preparation scores are dropped to account for illness, travel, and other unforeseen circumstances.
+        </p>
+      </li>
+      <li>
+        <title>Presentations</title>
+        <p>
+          You are required to give four presentations during the quarter, and each one earns a quarter of the credit for this part.
+          It is your responsibility to be prepared often enough to give four presentations.
+        </p>
+      </li>
+    </dl>
+  </p>
+</subsection>

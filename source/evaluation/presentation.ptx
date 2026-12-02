@@ -4,13 +4,14 @@
 %coursevars;
 ]>
 <subsection xml:id="presentation" component="graduate">
-  <title>Presentation</title>
+  <title>Graduate Presentation</title>
   <p>
     Several sections of <pubtitle>&book;</pubtitle> are labeled <q>Excursion</q> or <q>Exploration.</q>
     Each of these sections introduces a topic that lies beyond the core material of the course.
   </p>
   <p>
     Each graduate student will choose one excursion or exploration, study it independently, and give a 20-minute presentation on it to the class.
+    This is separate from the short presentations of homework problems described above.
   </p>
   <p>
     Each student must choose a different section, and the choice must be approved by the instructor.

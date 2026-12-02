@@ -10,7 +10,7 @@
       <li><p>State and apply the central theorems of a first course, including the characterizations of trees and Eulerian graphs, Menger's Theorem, Hall's Theorem, the Euler Identity, and Brooks' Theorem.</p></li>
       <li><p>Carry out standard algorithms on graphs, such as finding a minimum spanning tree, and explain why they are correct.</p></li>
       <li><p>Read and construct proofs about graphs using direct proof, proof by contradiction, mathematical induction, and extremal arguments.</p></li>
-      <li><p>Communicate mathematical arguments clearly, precisely, and rigorously in written form.</p></li>
+      <li><p>Communicate mathematical arguments clearly, precisely, and rigorously, both in writing and at the board.</p></li>
       <li component="graduate"><p>Learn a topic in graph theory independently from a written source and present it orally to an audience of peers.</p></li>
     </ul>
   </p>

@@ -15,12 +15,11 @@
     <!-- graduate: The Math 5353 syllabus (course number, weights, extra requirements). -->
     <!-- Exactly one of undergraduate/graduate must be listed. -->
     <!-- exams: Course has exams. -->
-    <!-- engagement: Course has graded engagement/participation. -->
+    <!-- engagement: Course has graded preparation and presentations. -->
     <!-- homework: Course has homework -->
-    <!-- quizzes: Course has quizzes -->
     <!-- BARC: Course has university tutoring resources -->
     <!-- mathclub: Course has club tutoring resources -->
-    <version include="graduate exams engagement homework quizzes"/>
+    <version include="graduate exams engagement homework"/>
   </source>
   
   <latex print="no" sides="one" font-size="10" draft="no">
